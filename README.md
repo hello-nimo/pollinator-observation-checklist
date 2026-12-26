@@ -1,1 +1,3 @@
-# pollinator-observation-checklist
+# Pollinator Observation Checklist
+
+A small, private, single-page checklist for recording comparable pollinator snapshots. It prompts for a chosen patch, date/time, fixed duration, viewing distance, weather/light, flowers in view, observations, and method notes. Submitting displays a locally formatted summary; it does not send or persist data. Use consistent conditions when practical, and describe deviations rather than implying a complete census.

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pollinator Observation Checklist</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">A quiet field guide</p>
+      <h1>Pollinator snapshot</h1>
+      <p>One short, repeatable observation can make useful notes without turning a visit into a complete count.</p>
+    </header>
+
+    <section class="card" aria-labelledby="setup-title">
+      <h2 id="setup-title">Before you begin</h2>
+      <ul>
+        <li>Choose one plant or clearly defined patch.</li>
+        <li>Use the same observation duration each time.</li>
+        <li>Watch from a consistent, comfortable distance; avoid touching or blocking flowers.</li>
+        <li>Record conditions that may affect what you see.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="record-title">
+      <h2 id="record-title">Snapshot notes</h2>
+      <form id="notes-form">
+        <label>Plant or patch <input name="site" placeholder="e.g. purple clover patch"></label>
+        <div class="row">
+          <label>Date <input name="date" type="date"></label>
+          <label>Start time <input name="time" type="time"></label>
+        </div>
+        <div class="row">
+          <label>Duration (minutes) <input name="duration" type="number" min="1" value="5"></label>
+          <label>Viewing distance <input name="distance" placeholder="e.g. about 1 m"></label>
+        </div>
+        <label>Weather and light <input name="weather" placeholder="cloud, wind, sun, temperature if known"></label>
+        <label>Flowers in view <input name="flowers" placeholder="approximate number or description"></label>
+        <label>Pollinator observations <textarea name="observations" rows="4" placeholder="What did you see during this snapshot? Distinguish visits from individuals when unsure."></textarea></label>
+        <label>Notes on method or disturbance <textarea name="method" rows="3" placeholder="Anything that differed from your usual setup?"></textarea></label>
+        <button type="submit">Show my notes</button>
+      </form>
+      <p id="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="card" aria-labelledby="remember-title">
+      <h2 id="remember-title">Keep comparisons fair</h2>
+      <p>Use the same site, duration, distance, and counting approach where practical. If conditions or timing differ, write that down rather than treating snapshots as directly equivalent.</p>
+      <p>This checklist stores nothing on a server. Copy or save your notes somewhere private if you want to keep them.</p>
+    </section>
+    <footer>Small observations, made carefully.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
